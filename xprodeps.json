@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "catalog": "externpro/libstrophe",
-  "pins_sha256": "61c6ed1c1ff9af63f23fc0c2539387f9beee2adf0c90b0fd9e1d1bbe99793040",
+  "pins_sha256": "03da983494015b564059e71b6f9d2d04afb09a3aeab792d60926db9ed8758063",
   "aliases": {"BZip2": "bzip2", "Boost": "boost", "CURL": "curl", "Ceres": "ceres-solver", "EXPAT": "libexpat", "Eigen3": "eigen", "GEOS": "geos", "GLEW": "glew", "GTest": "googletest", "HDF5": "hdf5", "Jasper": "jasper", "LibSSH2": "libssh2", "Libssh2": "libssh2", "Lua": "lua", "OpenSSL": "openssl", "Patch": "patch", "Protobuf": "protobuf", "ZLIB": "zlib", "wx": "wxWidgets", "wxwidgets": "wxWidgets"},
   "nodes": {
     "libstrophe": {"repo": "github.com/externpro/libstrophe", "tag": "xpv0.9.1.7", "manifest_sha256": "af2edbac25a74abec8364eebd947e643e1681ec715a88b89e1b3c9b04e97a4e3", "origin": "catalog", "desc": "A simple, lightweight C library for writing XMPP client", "license": "[MIT OR GPL-3.0-only](https://github.com/strophe/libstrophe/blob/0.9.1/LICENSE.txt 'dual licensed under MIT and GPLv3 licenses')", "web": "http://strophe.im/libstrophe/", "upstream": "github.com/strophe/libstrophe", "xpdiff": "intro", "base": "0.9.1"},
